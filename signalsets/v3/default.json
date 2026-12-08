@@ -189,6 +189,39 @@
   "signals": [
     {"id": "LR4_CHARGE_AIR_TEMP", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Charge air temp"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "053B"}, "freq": 3600,
+  "signals": [
+    {"id": "LR4_MIS_CAT_DAMAGE_1",          "path": "Engine", "fmt": {            "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Misfires for catalyst damage, cylinder 1"},
+    {"id": "LR4_MIS_CAT_DAMAGE_2",          "path": "Engine", "fmt": {"bix": 8,   "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Misfires for catalyst damage, cylinder 2"},
+    {"id": "LR4_MIS_CAT_DAMAGE_3",          "path": "Engine", "fmt": {"bix": 16,  "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Misfires for catalyst damage, cylinder 3"},
+    {"id": "LR4_MIS_CAT_DAMAGE_4",          "path": "Engine", "fmt": {"bix": 24,  "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Misfires for catalyst damage, cylinder 4"},
+    {"id": "LR4_MIS_CAT_DAMAGE_5",          "path": "Engine", "fmt": {"bix": 32,  "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Misfires for catalyst damage, cylinder 5"},
+    {"id": "LR4_MIS_CAT_DAMAGE_6",          "path": "Engine", "fmt": {"bix": 40,  "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Misfires for catalyst damage, cylinder 6"},
+    {"id": "LR4_MIS_EMISSIONS_1",           "path": "Engine", "fmt": {"bix": 64,  "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Misfires for emissions failure, cylinder 1"},
+    {"id": "LR4_MIS_EMISSIONS_2",           "path": "Engine", "fmt": {"bix": 72,  "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Misfires for emissions failure, cylinder 2"},
+    {"id": "LR4_MIS_EMISSIONS_3",           "path": "Engine", "fmt": {"bix": 80,  "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Misfires for emissions failure, cylinder 3"},
+    {"id": "LR4_MIS_EMISSIONS_4",           "path": "Engine", "fmt": {"bix": 88,  "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Misfires for emissions failure, cylinder 4"},
+    {"id": "LR4_MIS_EMISSIONS_5",           "path": "Engine", "fmt": {"bix": 96,  "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Misfires for emissions failure, cylinder 5"},
+    {"id": "LR4_MIS_EMISSIONS_6",           "path": "Engine", "fmt": {"bix": 104, "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Misfires for emissions failure, cylinder 6"},
+    {"id": "LR4_COMBINED_MIS_FIRING",       "path": "Engine", "fmt": {"bix": 128, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Combined misfire - firing cycle counter, catalyst"},
+    {"id": "LR4_COMBINED_MIS_FIRING_CYCLE", "path": "Engine", "fmt": {"bix": 144, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Combined misfire - firing cycle counter, emission"},
+    {"id": "LR4_COMBINED_MIS_TOT_MIS",      "path": "Engine", "fmt": {"bix": 160, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Combined misfire - total misfire counters for catalyst damage during this trip"},
+    {"id": "LR4_TOT_MIS_COUNTERS",          "path": "Engine", "fmt": {"bix": 176, "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Total misfire counters for emission failure during this trip"},
+    {"id": "LR4_CAT_DAMAGE_OUTPUT_1",       "path": "Engine", "fmt": {"bix": 200, "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Catalyst damage output counter, cylinder 1"},
+    {"id": "LR4_CAT_DAMAGE_OUTPUT_2",       "path": "Engine", "fmt": {"bix": 208, "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Catalyst damage output counter, cylinder 2"},
+    {"id": "LR4_CAT_DAMAGE_OUTPUT_3",       "path": "Engine", "fmt": {"bix": 216, "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Catalyst damage output counter, cylinder 3"},
+    {"id": "LR4_CAT_DAMAGE_OUTPUT_4",       "path": "Engine", "fmt": {"bix": 224, "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Catalyst damage output counter, cylinder 4"},
+    {"id": "LR4_CAT_DAMAGE_OUTPUT_5",       "path": "Engine", "fmt": {"bix": 232, "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Catalyst damage output counter, cylinder 5"},
+    {"id": "LR4_CAT_DAMAGE_OUTPUT_6",       "path": "Engine", "fmt": {"bix": 240, "len": 8,  "max": 255,   "unit": "scalar" }, "name": "Catalyst damage output counter, cylinder 6"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0543"}, "freq": 5,
+  "signals": [
+    {"id": "LR4_IAT_B2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature B2"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1310"}, "freq": 5,
+  "signals": [
+    {"id": "LR4_EOT_ESTIMATED", "path": "Engine", "fmt": { "len": 16, "max": 615, "min": -40, "div": 100, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature estimated"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "DD01"}, "freq": 600,
   "signals": [
     {"id": "LR4_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "nullmin": 0, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
